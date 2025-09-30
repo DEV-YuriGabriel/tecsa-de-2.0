@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tec.Saúde</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Tela de Login -->
+    <div class="login-screen" id="loginScreen">
+      <div class="login-container">
+        <h1>TecSaúde: Login</h1>
+
+        <form id="loginForm">
+          <div class="input-box">
+            <input type="email" id="email" placeholder="E-mail" required />
+            <i class="fas fa-envelope"></i>
+          </div>
+
+          <div class="input-box">
+            <input type="password" id="password" placeholder="Senha" required />
+            <i class="fas fa-lock"></i>
+          </div>
+
+          <div class="social-login">
+            <a href="#" class="social-btn google">
+              <i class="fab fa-google"></i>
+              Entrar com Google
+            </a>
+
+            <a href="#" class="social-btn twitter">
+              <i class="fab fa-x-twitter"></i>
+              Entrar com X (Twitter)
+            </a>
+
+            <a href="#" class="social-btn github">
+              <i class="fab fa-github"></i>
+              Entrar com GitHub
+            </a>
+          </div>
+
+          <div class="remember-forgot">
+            <label> <input type="checkbox" /> Lembrar-me </label>
+            <a href="#">Esqueceu a senha?</a>
+          </div>
+
+          <button type="submit" class="login-btn">Entrar</button>
+
+          <div class="register-link">
+            <p>Não tem conta? <a href="#">Registrar-se</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Landing Page (inicialmente oculta) -->
+    <div class="landing-page" id="landingPage">
+      <header class="header">
+        <nav class="nav-container">
+          <div class="logo">
+            <i class="fas fa-heartbeat"></i>
+            TecSaúde
+          </div>
+          <ul class="nav-menu">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#contact">Contato</a></li>
+            <li><a href="#scheduling">Agendamento</a></li>
+          </ul>
+          <a href="#" class="cta-button" id="logoutButton">Sair</a>
+        </nav>
+      </header>
+
+      <section class="hero" id="home">
+        <div class="hero-container">
+          <div class="hero-content">
+            <h1>TecSaúde: Sua Saúde, Nossa Tecnologia, Seu Bem-estar.</h1>
+            <p>
+              Nossa plataforma garante cuidados personalizados, priorizando seu
+              conforto, otimizando seu tempo e democratizando o acesso à saúde.
+            </p>
+            <div class="hero-buttons">
+              <a href="#" class="btn-primary">Agendar Consulta</a>
+              <a href="#services" class="btn-secondary">Nossos Serviços</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="doctor-illustration">
+              <i
+                class="fas fa-user-md"
+                style="font-size: 4rem; margin-bottom: 1rem"
+              ></i>
+              <h3>Dr. Maria Silva</h3>
+              <p style="margin: 0.5rem 0">Cardiologista</p>
+              <div
+                style="
+                  display: flex;
+                  justify-content: center;
+                  gap: 0.5rem;
+                  margin-top: 1rem;
+                "
+              >
+                <span style="color: #ffd700"><i class="fas fa-star"></i></span>
+                <span style="color: #ffd700"><i class="fas fa-star"></i></span>
+                <span style="color: #ffd700"><i class="fas fa-star"></i></span>
+                <span style="color: #ffd700"><i class="fas fa-star"></i></span>
+                <span style="color: #ffd700"><i class="fas fa-star"></i></span>
+              </div>
+              <p style="margin-top: 1rem; opacity: 0.8">
+                Mais de 500 consultas online realizadas
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="container">
+          <div class="section-title">
+            <h2>Por que Escolher a TecSaúde?</h2>
+            <p>
+              Oferecemos a mais avançada plataforma de telemedicina com foco na
+              segurança, praticidade e qualidade do atendimento.
+            </p>
+          </div>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-lock"></i>
+              </div>
+              <h3>Segurança de Dados</h3>
+              <p>
+                Seus dados médicos são protegidos com criptografia de ponta a
+                ponta, garantindo total privacidade e confidencialidade.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <h3>Agendamento Flexível</h3>
+              <p>
+                Agende consultas 24/7 de acordo com sua disponibilidade, sem
+                filas ou tempo de espera.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-user-md"></i>
+              </div>
+              <h3>Profissionais Qualificados</h3>
+              <p>
+                Nossa equipe é composta por médicos especialistas e altamente
+                capacitados para oferecer o melhor atendimento.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h3>Atendimento Multiplataforma</h3>
+              <p>
+                Acesse nossa plataforma de qualquer dispositivo - computador,
+                tablet ou smartphone.
+              </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-universal-access"></i>
+            </div>
+            <h3>Acessibilidade</h3>
+            <p>
+             Usabilidade intuitiva, compatibilidade com leitores de tela, textos legíveis e manutenibilidade facilitando correções de bugs e atualizações frequentes.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-id-card"></i>
+            </div>
+            <h3>Sistema GOV</h3>
+            <p>
+               Nossa plataforma disponibiliza um login via GOV.BR, garantindo segurança e autenticação.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="container">
+          <div class="section-title">
+            <h2>Nossos Serviços</h2>
+            <p>
+              Oferecemos uma gama completa de serviços de saúde para atender
+              suas necessidades.
+            </p>
+          </div>
+          <div class="services-grid">
+            <div class="service-card">
+              <h4>Consultas Online</h4>
+              <p>
+                Atendimento médico por videochamada com qualidade e praticidade.
+              </p>
+            </div>
+            <div class="service-card">
+              <h4>Prescrição Digital</h4>
+              <p>
+                Receba suas receitas e atestados digitalmente, com validade
+                legal.
+              </p>
+            </div>
+            <div class="service-card">
+              <h4>Exames e Resultados</h4>
+              <p>
+                Acesso online aos seus exames e laudos médicos de forma segura.
+              </p>
+            </div>
+            <div class="service-card">
+              <h4>Prontuário Eletrônico</h4>
+              <p>
+                Tenha seu histórico médico sempre disponível de forma
+                organizada.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" id="scheduling">
+        <div class="container">
+          <h2>Pronto para Cuidar da Sua Saúde?</h2>
+          <p>
+            Agende sua consulta agora e experimente a revolução da telemedicina
+            com toda a comodidade e segurança que você merece.
+          </p>
+          <a href="#" class="btn-primary">Agendar Consulta Online</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>TecSaúde</h3>
+              <p>
+                Sua plataforma de telemedicina completa, oferecendo atendimento
+                médico de qualidade a qualquer hora e lugar.
+              </p>
+            </div>
+            <div class="footer-section">
+              <h3>Links Rápidos</h3>
+              <ul>
+                <li><a href="#home">Início</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#contact">Contato</a></li>
+              </ul>
+            </div>
+            <div class="footer-section">
+              <h3>Contato</h3>
+              <ul>
+                <li><i class="fas fa-phone"></i> (11) 9999-9999</li>
+                <li><i class="fas fa-envelope"></i> contato@tecsaude.com</li>
+                <li>
+                  <i class="fas fa-map-marker-alt"></i> Brasília, DF - Brasil
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2023 TecSaúde - Todos os direitos reservados.</p>
+          </div>
+        </div>
+      </footer>
+      <div class="scheduling-screen" id="schedulingScreen" style="display:none;">
+      <div class="container_2">
+        <h2 class="h2_2">Agende sua Consulta</h2>
+        <form onsubmit="event.preventDefault(); alert('Consulta Agendada!'); showLanding();">
+          <label for="nome" class="label_2">Nome:</label>
+          <input type="text" id="nome" class="input_2" required />
+
+          <label for="data" class="label_2">Data:</label>
+          <input type="date" id="data" class="input_2" required />
+
+          <label for="hora" class="label_2">Hora:</label>
+          <input type="time" id="hora" class="input_2" required />
+
+          <button type="submit" class="button_2">Confirmar</button>
+        </form>
+        <button class="button_2" style="background:#666;margin-top:10px;" onclick="showLanding()">Voltar</button>
+      </div>
+    </div>
+
+    </div>
+
+
+    
+
+    <script src="script.js"></script>
+  </body>
+</html>
